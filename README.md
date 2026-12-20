@@ -15,7 +15,6 @@ Informatics Engineering student focused on building full-stack web applications,
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=msyafiqakmal2-oss&theme=tokyonight" alt="GitHub Streak" height="160" />
 </p>
 
-
 #### 📫 Connect with me
 - LinkedIn: [linkedin.com/in/username-kamu](https://linkedin.com/in/username-kamu)
 - Email: m.syafiq.akmal2@gmail.com
