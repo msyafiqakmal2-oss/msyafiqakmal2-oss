@@ -10,7 +10,7 @@ Informatics Engineering student focused on building full-stack web applications,
 ![Tech Stack](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,php,laravel,go,kotlin,docker,linux,git,mysql,mongodb)
 
 #### 📌 Featured Projects
-- **[KATIB](https://github.com/msyafiqakmal2-oss/Typing-Arabic-By-WaliSongo)** — Platform web gamifikasi untuk latihan mengetik cepat bahasa Arab (Firebase). | [Live Demo](https://link-vercel-kamu.vercel.app)
+- **[KATIB](https://github.com/msyafiqakmal2-oss/Typing-Arabic-By-WaliSongo)** — Platform web gamifikasi untuk latihan mengetik cepat bahasa Arab (Firebase). | [Live Demo](https://typing-arabic-pied.vercel.app/)
 - **[EduNexus / nexusstack](https://github.com/msyafiqakmal2-oss/nama-repo)** — Aplikasi microservices dengan Go & Docker. | [Live Demo](https://link-render-kamu.onrender.com)
 
 #### 📊 GitHub Stats
