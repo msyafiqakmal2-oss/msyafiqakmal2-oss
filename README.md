@@ -1,5 +1,7 @@
 ### Hi there, I'm Muhammad Syafiq Akmal 👋
 
+<img src="![Uploading Happy Dance GIF by GONRYON._.O.gif…]()" width="200" alt="stiker gif" />
+
 Informatics Engineering student focused on building full-stack web applications, REST APIs, and clean user interfaces.
 
 #### 🚀 Tech Stack
