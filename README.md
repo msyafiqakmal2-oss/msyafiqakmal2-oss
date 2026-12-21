@@ -1,6 +1,7 @@
 ### Hi there, I'm Muhammad Syafiq Akmal 👋
 
-<img src="![Uploading Happy Dance GIF by GONRYON._.O.gif…]()" width="200" alt="stiker gif" />
+<img src="https://github.com/user-attachments/assets/c9248bac-a310-4973-b794-7391a1227f59"" width="200" alt="<img width="360" height="360" alt="Happy Dance GIF by GONRYON _ O" />
+" />
 
 Informatics Engineering student focused on building full-stack web applications, REST APIs, and clean user interfaces.
 
