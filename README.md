@@ -6,6 +6,10 @@
 
 Informatics Engineering student focused on building full-stack web applications, REST APIs, and clean user interfaces.
 
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&width=500&lines=Hi+there%2C+I'm+Muhammad+Syafiq+Akmal;Full-Stack+Web+Developer;Informatics+Engineering+Student" alt="Typing SVG" />
+</p>
+
 #### 🚀 Tech Stack
 ![Tech Stack](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,php,laravel,go,kotlin,docker,linux,git,mysql,mongodb)
 
