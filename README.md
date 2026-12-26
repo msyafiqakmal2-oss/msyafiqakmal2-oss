@@ -18,17 +18,12 @@ Informatics Engineering student focused on building full-stack web applications,
 - **[EduNexus / nexusstack](https://github.com/msyafiqakmal2-oss/nama-repo)** — Aplikasi microservices dengan Go & Docker. | [Live Demo](https://link-render-kamu.onrender.com)
 
 #### 📊 GitHub Stats
-#### 📊 GitHub Stats
-<div align="center">
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=msyafiqakmal2-oss&show_icons=true&theme=tokyonight&rank_icon=github&hide_border=true&include_all_commits=true&count_private=true&custom_title=Muhammad%20Syafiq%20Akmal's%20GitHub%20Stats" alt="GitHub Stats" height="165" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=msyafiqakmal2-oss&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide_title=true" alt="Top Languages" height="165" />
-  </p>
-  <p>
-    <img src="https://streak-stats.demolab.com?user=msyafiqakmal2-oss&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" width="85%" />
-  </p>
-</div>
-
-#### 📫 Connect with me
+<p align="left">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=msyafiqakmal2-oss&show_icons=true&theme=tokyonight&rank_icon=github&hide_border=true&include_all_commits=true&count_private=true&custom_title=Muhammad%20Syafiq%20Akmal's%20GitHub%20Stats" alt="GitHub Stats" height="150" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=msyafiqakmal2-oss&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide_title=true" alt="Top Languages" height="150" />
+</p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=msyafiqakmal2-oss&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" height="150" />
+</p>#### 📫 Connect with me
 - LinkedIn: https://www.linkedin.com/in/muhammad-syafiq-akmal-447a58373/
 - Email: m.syafiq.akmal2@gmail.com
