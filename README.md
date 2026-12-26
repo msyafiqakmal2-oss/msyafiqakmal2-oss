@@ -21,11 +21,16 @@ Informatics Engineering student focused on building full-stack web applications,
 <p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=msyafiqakmal2-oss&theme=tokyonight" alt="GitHub Streak" height="160" />
 </p>
-<img 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=msyafiqakmal2-oss&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide_title=true" 
+<p>
+    <img   src="https://github-readme-stats.vercel.app/api?username=msyafiqakmal2-oss&show_icons=true&theme=tokyonight&rank_icon=github&hide_border=true&include_all_commits=true&count_private=true&custom_title=Muhammad%20Syafiq%20Akmal's%20GitHub%20Stats" 
+      alt="GitHub Stats" 
+      height="165" 
+    />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=msyafiqakmal2-oss&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide_title=true" 
       alt="Top Languages" 
       height="165" 
     />
+  </p>
 
 #### 📫 Connect with me
 - LinkedIn: https://www.linkedin.com/in/muhammad-syafiq-akmal-447a58373/
