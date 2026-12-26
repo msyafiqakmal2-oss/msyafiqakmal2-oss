@@ -24,5 +24,5 @@ Informatics Engineering student focused on building full-stack web applications,
 </p>
 
 #### 📫 Connect with me
-- LinkedIn: [linkedin.com/in/username-kamu](https://linkedin.com/in/username-kamu)
+- LinkedIn: [linkedin.com/in/muhammad-syafiq-akmal-447a58373)
 - Email: m.syafiq.akmal2@gmail.com
